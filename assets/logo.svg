@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">sameray geometric engineering mark</title>
+  <defs>
+    <g id="rails">
+      <path d="M-195 120L-182 98H113L126 120Z"/>
+      <path d="M-173 83L-160 61H92L105 83Z"/>
+    </g>
+  </defs>
+  <g fill="#0E1726" transform="translate(256 278)">
+    <use href="#rails"/>
+    <use href="#rails" transform="rotate(120)"/>
+    <use href="#rails" transform="rotate(240)"/>
+  </g>
+</svg>

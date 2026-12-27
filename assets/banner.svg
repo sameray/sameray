@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
   <title id="title">sameray — Engineering &amp; Applied AI</title>
-  <desc id="desc">A dark navy engineering banner with a turquoise accent and an abstract connected system diagram.</desc>
+  <desc id="desc">A dark navy engineering banner with a turquoise accent and a symmetrical triangular mark made from paired rails.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E1726"/>
@@ -19,24 +19,10 @@
     <text x="62" y="154" fill="#F3F7FA" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">sameray<tspan fill="#52DCC2">.</tspan></text>
     <text x="65" y="206" fill="#BDE0E7" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="500">Engineering &amp; Applied AI</text>
     <text x="66" y="260" fill="#B4C5D5" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="18" letter-spacing=".4">Infrastructure / Automation / Intelligent Systems</text>
-    <g fill="none" stroke="#70A2BB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M768 91H822L850 119M768 231H822L850 203M940 119L968 91H1022M940 203L968 231H1022"/>
-      <path d="M895 70V105M895 215V250M840 161H790M950 161H1000"/>
-      <rect x="850" y="115" width="90" height="92" rx="17" fill="#142B40" stroke="#52DCC2" stroke-width="3"/>
-      <rect x="868" y="133" width="54" height="56" rx="10" stroke="#52DCC2" fill="#1C4552"/>
-      <path d="M879 161h10l6-12 8 25 6-13h5" stroke="#A1F4E1" stroke-width="2.7"/>
-      <rect x="749" y="72" width="36" height="36" rx="7" fill="#152E43"/>
-      <path d="M758 82h18M758 89h18M758 96h18"/>
-      <rect x="749" y="212" width="36" height="36" rx="7" fill="#152E43"/>
-      <path d="M758 222h18M758 229h18M758 236h18"/>
-      <rect x="1005" y="72" width="36" height="36" rx="7" fill="#152E43"/>
-      <path d="M1018 82l-6 8 6 8M1028 82l6 8-6 8"/>
-      <rect x="1005" y="212" width="36" height="36" rx="7" fill="#152E43"/>
-      <path d="M1016 231l5 5 10-12" stroke="#52DCC2"/>
-      <circle cx="895" cy="70" r="5" fill="#52DCC2" stroke="none"/>
-      <circle cx="895" cy="250" r="5" fill="#52DCC2" stroke="none"/>
-      <circle cx="790" cy="161" r="4" fill="#70A2BB" stroke="none"/>
-      <circle cx="1000" cy="161" r="4" fill="#70A2BB" stroke="none"/>
+    <g fill="#F3F7FA" transform="translate(900 179) scale(.56)">
+      <path id="brand-rails" d="M-195 120L-182 98H113L126 120Z M-173 83L-160 61H92L105 83Z"/>
+      <use href="#brand-rails" transform="rotate(120)"/>
+      <use href="#brand-rails" transform="rotate(240)"/>
     </g>
   </g>
 </svg>

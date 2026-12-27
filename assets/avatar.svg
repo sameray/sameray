@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">sameray profile mark</title>
+<rect width="512" height="512" fill="#0E1726"/>
+<g fill="#F3F7FA" transform="translate(256 284) scale(.84)">
+  <path id="avatar-rails" d="M-195 120L-182 98H113L126 120Z M-173 83L-160 61H92L105 83Z"/>
+  <use href="#avatar-rails" transform="rotate(120)"/>
+  <use href="#avatar-rails" transform="rotate(240)"/>
+</g>
+</svg>
